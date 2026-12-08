@@ -8,3 +8,5 @@ Day 3: Interesting day for debugging. Created a search.py with rapid fuzz module
 Day 4: Interesting results and I thought it would have been straightforward with good results but from coding perspective its simply rapidfuzz where it is matching words/sentences to corpus. These words match to much more than one verse since words are repeating. It is matching "words" and not "meaning"- this is where gap in research is. 
 
 Keep this initial idea or project for later research. 
+
+Day 1: Just embedding model which will look at context for similarity rather than words
