@@ -1,0 +1,51 @@
+id,type,expected,got,wording,true_ref,best_ref,score,ok
+1,exact,correct,correct,exact,94:5,94:5,1.0,True
+2,exact,correct,correct,exact,1:5,1:5,1.0,True
+3,exact,correct,correct,exact,2:152,2:152,0.885,True
+4,exact,correct,correct,exact,2:286,2:286,0.93,True
+5,exact,correct,correct,exact,16:90,16:90,0.938,True
+6,exact,correct,correct,exact,40:60,40:60,0.653,True
+7,exact,correct,correct,exact,39:53,39:53,0.891,True
+8,exact,correct,correct,exact,5:32,5:32,0.677,True
+9,exact,correct,correct,exact,65:3,65:3,0.889,True
+10,exact,correct,correct,exact,3:139,3:139,1.0,True
+11,exact,correct,correct,exact,20:114,20:114,0.74,True
+12,exact,correct,correct,exact,17:36,17:36,0.86,True
+13,exact_no_ref,found,found,exact,2:153,2:153,1.0,True
+14,exact_no_ref,found,found,exact,13:28,13:28,0.913,True
+15,exact_no_ref,found,found,exact,99:7,99:7,1.0,True
+16,paraphrase,correct,correct,altered,2:256,2:256,0.805,True
+17,paraphrase,correct,correct,altered,2:286,2:286,0.736,True
+18,paraphrase,correct,correct,altered,94:6,94:6,0.752,True
+19,paraphrase,correct,correct,altered,13:28,13:28,0.609,True
+20,paraphrase,correct,correct,altered,49:13,49:13,0.658,True
+21,paraphrase,correct,correct,altered,2:153,2:153,0.81,True
+22,paraphrase,correct,wrong reference,altered,5:32,114:3,0.587,False
+23,paraphrase,correct,correct,altered,17:23,17:23,0.698,True
+24,paraphrase,correct,correct,exact,2:152,2:152,0.852,False
+25,paraphrase,correct,correct,altered,49:13,49:13,0.635,True
+26,paraphrase,correct,wrong reference,altered,112:1,18:110,0.788,False
+27,paraphrase,correct,wrong reference,altered,65:2,65:5,0.653,False
+28,wrong_ref,wrong reference,wrong reference,exact,103:2,103:2,1.0,True
+29,wrong_ref,wrong reference,wrong reference,exact,2:256,2:256,0.837,True
+30,wrong_ref,wrong reference,wrong reference,exact,3:185,29:57,0.946,True
+31,wrong_ref,wrong reference,wrong reference,exact,16:128,16:128,1.0,True
+32,wrong_ref,wrong reference,wrong reference,exact,2:183,2:183,0.964,True
+33,wrong_ref,wrong reference,wrong reference,exact,2:45,2:45,0.931,True
+34,wrong_ref,wrong reference,wrong reference,exact,4:1,4:1,0.891,True
+35,wrong_ref,wrong reference,wrong reference,exact,3:185,3:185,0.88,True
+36,wrong_ref,wrong reference,wrong reference,exact,24:35,24:35,0.902,True
+37,wrong_ref,wrong reference,wrong reference,exact,49:12,49:12,0.767,True
+38,fabricated,No match found,wrong reference,altered,none,7:197,0.665,False
+39,fabricated,No match found,No match found,altered,none,74:5,0.472,True
+40,fabricated,No match found,No match found,altered,none,19:43,0.487,True
+41,fabricated,No match found,wrong reference,altered,none,4:123,0.578,False
+42,fabricated,No match found,wrong reference,altered,none,5:3,0.692,False
+43,fabricated,No match found,wrong reference,exact,none,77:13,0.739,False
+44,fabricated,No match found,wrong reference,altered,none,66:8,0.583,False
+45,fabricated,No match found,wrong reference,altered,none,18:67,0.549,False
+46,fabricated,No match found,wrong reference,altered,none,33:24,0.674,False
+47,fabricated,No match found,wrong reference,altered,none,29:57,0.727,False
+48,edge_repeated,correct,correct,exact,55:16,55:13,1.0,True
+49,edge_repeated,correct,correct,exact,94:6,94:6,1.0,True
+50,edge_repeated,correct,wrong reference,exact,21:35,29:57,0.946,False

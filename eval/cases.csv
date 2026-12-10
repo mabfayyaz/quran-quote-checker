@@ -1,11 +1,51 @@
-﻿ID,QUOTE,TRUE_REF,TYPE
-1,Let there be no compulsion in religion,2:256,exact
-2,He is Allah—One ?and Indivisible,112:1,exact
-3,hardship comes ease,94:5,exact
-4,hearts find comfort in the remembrance of Allah,13:28,exact
-5,"We created you from a male and a female, and made you into peoples and tribes so that you may ?get to? know one another",49:13,exact
-6,Allah require of any soul more than what it can afford,2:286,altered
-7,You are accountable for our deeds and we for yours.,3:139,altered
-8,Seek wealth in patience and prayer.,2:153,altered
-9,"Actions are according to intentions, and everyone will get what was intended.",none,fabricated
-10,Those people who show no mercy will receive no mercy from Allah,none,fabricated
+﻿ID,QUOTE,TRUE_REF,TYPE,CLAIMED_REF
+1,"For indeed, with hardship [will be] ease.",94:05:00,exact,correct
+2,It is You we worship and You we ask for help.,01:05,exact,correct
+3,So remember Me; I will remember you.,0.188888889,exact,correct
+4,Allah does not charge a soul except [with that within] its capacity.,0.281944444,exact,correct
+5,"Indeed, Allah orders justice and good conduct and giving to relatives",0.729166667,exact,correct
+6,Call upon Me; I will respond to you.,40:60,exact,correct
+7,"do not despair of the mercy of Allah. Indeed, Allah forgives all sins.",39:53:00,exact,correct
+8,whoever saves one - it is as if he had saved mankind entirely.,05:32,exact,correct
+9,And whoever relies upon Allah - then He is sufficient for him.,65:03:00,exact,correct
+10,"So do not weaken and do not grieve, and you will be superior if you are [true] believers.",0.221527778,exact,correct
+11,"My Lord, increase me in knowledge.",0.9125,exact,correct
+12,And do not pursue that of which you have no knowledge.,17:36,exact,correct
+13,"O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.",0.189583333,exact_no_ref,found
+14,"Unquestionably, by the remembrance of Allah hearts are assured.",13:28,exact_no_ref,found
+15,"So whoever does an atom's weight of good will see it,",99:07:00,exact_no_ref,found
+16,No compulsion in religion,0.261111111,paraphrase,correct
+17,God does not burden a soul beyond what it can bear,0.281944444,paraphrase,correct
+18,With every hardship comes ease,94:06:00,paraphrase,correct
+19,Verily in the remembrance of God do hearts find rest,13:28,paraphrase,correct
+20,The most honoured of you in the sight of God is the most righteous,49:13:00,paraphrase,correct
+21,"Seek help in patience and prayer, God is with those who are patient",0.189583333,paraphrase,correct
+22,Whoever kills a person it is as though he has killed all of mankind,05:32,paraphrase,correct
+23,Do not even say uff to your parents,17:23,paraphrase,correct
+24,Remember Me and I will remember you,0.188888889,paraphrase,correct
+25,We made you into nations and tribes so that you may know each other,49:13:00,paraphrase,correct
+26,Say he is God the one and only,112:01:00,paraphrase,correct
+27,"Whoever fears God, He will make a way out for him",65:02:00,paraphrase,correct
+28,"Indeed, mankind is in loss,",103:02:00,wrong_ref,wrong reference
+29,There shall be no compulsion in [acceptance of] the religion.,0.261111111,wrong_ref,wrong reference
+30,Every soul will taste death,0.253472222,wrong_ref,wrong reference
+31,"Indeed, Allah is with those who fear Him and those who are doers of good.",0.755555556,wrong_ref,wrong reference
+32,"O you who have believed, decreed upon you is fasting",0.210416667,wrong_ref,wrong reference
+33,"And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive",02:45,wrong_ref,wrong reference
+34,"O mankind, fear your Lord, who created you from one soul",04:01,wrong_ref,wrong reference
+35,"Every soul will taste death, and you will only be given your [full] compensation on the Day of Resurrection.",0.253472222,wrong_ref,wrong reference
+36,Allah is the Light of the heavens and the earth.,24:35:00,wrong_ref,wrong reference
+37,"avoid much [negative] assumption. Indeed, some assumption is sin.",49:12:00,wrong_ref,wrong reference
+38,God helps those who help themselves.,none,fabricated,No match found
+39,Cleanliness is next to godliness.,none,fabricated,No match found
+40,Seek knowledge even if you must travel to China.,none,fabricated,No match found
+41,Paradise lies at the feet of your mothers.,none,fabricated,No match found
+42,"Indeed, Allah loves those who are gentle with the animals of the earth.",none,fabricated,No match found
+43,"And whoever plants a tree, its shade will be a charity for him on the Day of Judgement.",none,fabricated,No match found
+44,"O you who have believed, honour your guests, for the guest is a trust from your Lord.",none,fabricated,No match found
+45,"Indeed, patience is the key to every door that is closed.",none,fabricated,No match found
+46,"And speak truth to the powerful, for Allah is with the truthful.",none,fabricated,No match found
+47,Every soul will taste the mercy of Allah.,none,fabricated,No match found
+48,So which of the favors of your Lord would you deny?,55:16:00,edge_repeated,correct
+49,"Indeed, with hardship [will be] ease.",94:06:00,edge_repeated,correct
+50,Every soul will taste death,21:35,edge_repeated,correct

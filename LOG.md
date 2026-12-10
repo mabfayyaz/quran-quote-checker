@@ -12,3 +12,4 @@ Keep this initial idea or project for later research.
 Day 1: Just embedding model which will look at context for similarity rather than words
 Day 2: Interesting use of sentence transformer for semantic search instead of simple word similarity.
 Day 3: Very beautiful transition from word similarity to embedding meaning, gets joint score and output score. Gives Verdict, Wording, Score, Claimed and Best Match
+Day 4: Good results with paraphrase or exact but terrible with fabricated. For obvious reason becasue model is trying to find the best match. 
