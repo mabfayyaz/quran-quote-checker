@@ -2,3 +2,4 @@ pandas
 rapidfuzz
 sentence_transformers
 numpy
+matplotlib 
